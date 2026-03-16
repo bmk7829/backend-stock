@@ -3,8 +3,8 @@ flask-cors
 pandas
 numpy
 scikit-learn
-yfinance
 ta
 joblib
 textblob
 gunicorn
+yfinance
